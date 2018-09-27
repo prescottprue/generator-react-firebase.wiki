@@ -23,7 +23,7 @@ Confirm the following services are enabled for your Firebase project:
 1. Enable Firestore Database (test mode) and Real Time Database
 
 ## Start Local Project
-1. Create a project folder then enter the new folder by running: `mkdir myProject && cd myProject`
+1. Create a project folder then enter the new folder: `mkdir firething && cd firething`
 1. Now call the generator we installed through yeoman: `yo react-firebase`
 1. Answer the prompts:
     * *Github Username* - Your Github Username (leaving it blank will default to "testuser")
