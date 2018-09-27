@@ -10,7 +10,8 @@ Pick a project name. Everywhere that we use “firething”, replace that with y
 
 #### Cloud Messaging Config
 1. Go to `Project Settings > Cloud Messaging`
-2. Click "Generate Key Pair"
+1. `messagingSenderId` is part of app config
+1. For `publicVapidKey`: click "Generate Key Pair"
 ![Cloud Messaging](https://user-images.githubusercontent.com/2992224/46167177-f2666c80-c249-11e8-836d-65a1176f4802.png)
 
 ## Start Local Project
